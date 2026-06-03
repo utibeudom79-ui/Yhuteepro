@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="Index28.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website Falkon</title>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-logo">Falkon<span>.</span></div>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="#about" onclick="closeMenu()">Home</a></li>
+    <li><a href="#about" onclick="closeMenu()"><b>About Me</b></a></li>
+    <li><a href="projects.html" onclick="closeMenu()">Projects</a></li>
+    <li><a href="contact.html" onclick="closeMenu()">Contact Me</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <div class="glow-bloom"></div>
+  <div class="glow-ray"></div>
+  <div class="glow-ray glow-ray-2"></div>
+
+  <div class="hero-heading">
+    <h1 class="beyond">Beyond Aesthetics</h1>
+    <p id="p8"><b>the Falkon</b> approaches visual identity with clarity, structure, and intentional direction.<br>
+    A focus on modern design that balances simplicity, purpose, and impact.</p>
+  </div>
+
+  <div class="about-inner">
+    <div class="about-text">
+      <p class="eyebrow">About Me</p>
+      <p class="hello">&#10022; Transforming ideas into digital experiences &#10022;</p>
+      <h1 class="name">Hello, I'm<br><span>Enwongo Udom</span></h1>
+      <p class="bio">A passionate creative graphics designer,focused on creating beautiful, inspiratipnal designs for your business</p>CEO: falkon Studioz
+      <div class="cta-buttons">
+        
+        <a href="projects.html" class="btn-outline">View Projects</a>
+        <a class="btn-whatsapp"
+   href="https://api.whatsapp.com/send?phone=2347019244332&text=Hello%20I%20came%20from%20your%20portfolio.%20I%20would%20like%20to%20work%20with%20you."
+   target="_blank"
+   rel="noopener noreferrer">
+   Hire Me Now
+</a>
+      </div>
+    </div>
+
+    <div class="photo-wrap">
+      <div class="ring-outer">
+        <div class="ring-middle">
+          <div class="ring-dot"></div>
+          <div class="photo-circle">
+            <img src="img90.jpg" alt="Your Name">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-item">
+      <p class="stat-label">Total Projects</p>
+      <p class="stat-number">8<span>+</span></p>
+      <p class="stat-desc">Innovative solutions crafted</p>
+    </div>
+    <div class="stat-item">
+      <p class="stat-label">Certificates</p>
+      <p class="stat-number">1<span>+</span></p>
+      <p class="stat-desc">Professional skills validated</p>
+    </div>
+    <div class="stat-item">
+      <p class="stat-label">Years Experience</p>
+      <p class="stat-number">3<span>+</span></p>
+      <p class="stat-desc">Continuous learning journey</p>
+    </div>
+  </div>
+</section>
+
+<script>
+function toggleMenu(){
+  document.getElementById('navMenu').classList.toggle('open');
+  document.getElementById('hamburger').classList.toggle('active');
+}
+function closeMenu(){
+  document.getElementById('navMenu').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('active');
+
+}
+</script>
+</body>
+</html>
